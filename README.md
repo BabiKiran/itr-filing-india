@@ -6,6 +6,8 @@ Built for **AY 2026-27 (FY 2025-26)**.
 
 > [!WARNING]
 > **This is educational guidance, not tax advice, and it is tied to a specific assessment year.** Tax slabs, deduction limits, rebate thresholds, and filing deadlines change every year — sometimes mid-season. Always re-verify the current figures on incometax.gov.in before relying on anything here. For complex situations (business books, foreign assets, large capital gains, NRI residency, a tax notice already received), consult a qualified Chartered Accountant. The author accepts no liability for filings made using this skill.
+>
+> **Verify the AI's output — it can make mistakes.** This skill is run by an AI assistant, which can compute tax incorrectly, apply the wrong slab, or pick the wrong ITR form. Always cross-check its calculations, form selection, and figures against Form 26AS, the AIS, and the portal's own tax computation before submitting. Treat its guidance as a starting point to verify, not a final answer to trust blindly.
 
 ## What it does
 
